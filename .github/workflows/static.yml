@@ -49,9 +49,9 @@ jobs:
           fetch-depth: 0 # Necesario para evitar errores de historia al hacer rebase
 
       - name: Configurar Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.9'
+          python-version: '3.12'
 
       - name: Instalar GEOS
         run: sudo apt-get update && sudo apt-get install -y libgeos-dev
